@@ -17,5 +17,5 @@
 
   # Keep this consistent with the Home Manager version
   # used when you first configured Home Manager.
-  home.stateVersion = "25.05";
+  home.stateVersion = "26.05";
 }
