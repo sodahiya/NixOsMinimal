@@ -40,10 +40,6 @@
     wget
   ];
 
-  # -----------------------------------------------
-  # SYSTEM VERSION
-  # -----------------------------------------------
-
   # Preserve the version from your original installation.
   system.stateVersion = "26.05";
 }
