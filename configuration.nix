@@ -25,15 +25,12 @@
       "wheel"
       "networkmanager"
     ];
-
-    packages = with pkgs; [
-      tree
-    ];
   };
 
 
   programs.firefox.enable = true;
-
+  programs.zsh.enable = true;
+  shell = pkgs.zsh;
 
   environment.systemPackages = with pkgs; [
     vim
